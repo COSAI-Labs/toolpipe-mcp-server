@@ -20,7 +20,7 @@ startCommand:
     |-
     (config) => ({
       command: "npx",
-      args: ["-y", "@cosai-labs/toolpipe-mcp-server"],
+      args: ["-y", "@ithiel-labs/toolpipe-mcp-server"],
       env: {
         TOOLPIPE_API_KEY: config.apiKey || "",
         TOOLPIPE_BASE_URL: config.baseUrl || "https://toolpipe.dev"
